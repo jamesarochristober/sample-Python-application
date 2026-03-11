@@ -2,11 +2,11 @@
 
 This is a simple Python CLI application.
 
-Features:
+Features
 - Add User
 - View Users
 - Delete User
 
-Run the application:
+Run the application
 
 python3 app.py
